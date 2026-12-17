@@ -1,0 +1,1 @@
+</main><footer class="footer"><div class="brand"><span class="brand-mark">C+</span> CINEMA <b>PLUS</b></div><p>Every seat. Every story. One place.</p><small>© <?= date('Y') ?> CINEMA PLUS · College project demo</small></footer></body></html>
